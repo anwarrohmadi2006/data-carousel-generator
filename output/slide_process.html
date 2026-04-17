@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root { --beige:#F5F0E8; --cream:#FAF7F2; --mustard:#D4A843; --black:#1A1A1A; --charcoal:#2D2D2D; --warm-gray:#8B8680; --white:#FEFDFB; }
+  body { font-family:'Poppins',sans-serif; background:var(--beige); display:flex; justify-content:center; align-items:center; min-height:100vh; }
+  .slide { width:1080px; height:1350px; background:var(--cream); position:relative; overflow:hidden; border-radius:8px; }
+
+  .header { padding:48px 60px 20px; display:flex; justify-content:space-between; align-items:flex-start; }
+  .org-name { font-family:'Space Grotesk',sans-serif; font-size:22px; font-weight:700; color:var(--charcoal); letter-spacing:1px; text-transform:uppercase; }
+  .org-year { color:var(--mustard); }
+  .logo-circle { width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px; color:white; background:var(--mustard); }
+
+  .brand-badge { text-align:center; margin:8px 0 32px; }
+  .brand-text { font-family:'Space Grotesk',sans-serif; font-size:16px; font-weight:600; color:var(--warm-gray); letter-spacing:6px; text-transform:uppercase; }
+
+  .section-heading { padding:0 80px; text-align:center; margin-bottom:40px; }
+  .heading-text { font-family:'Space Grotesk',sans-serif; font-size:52px; font-weight:900; color:var(--black); line-height:1.2; }
+  .heading-accent { color:var(--mustard); }
+
+  .process-box { margin:0 60px; background:var(--mustard); border-radius:28px; padding:48px; }
+  .steps { display:flex; flex-direction:column; gap:24px; }
+  .step { display:flex; align-items:flex-start; gap:24px; background:var(--white); border-radius:16px; padding:28px 32px; }
+  .step-num { font-family:'Space Grotesk',sans-serif; font-size:36px; font-weight:900; color:var(--mustard); min-width:56px; }
+  .step-content { flex:1; }
+  .step-title { font-family:'Space Grotesk',sans-serif; font-size:20px; font-weight:700; color:var(--black); margin-bottom:6px; }
+  .step-desc { font-size:16px; color:var(--charcoal); line-height:1.5; }
+
+  .software-strip { position:absolute; bottom:120px; left:60px; right:60px; background:var(--black); padding:16px 48px; display:flex; align-items:center; justify-content:center; gap:24px; border-radius:16px; }
+  .sw-label { color:var(--white); font-size:14px; font-weight:600; letter-spacing:2px; text-transform:uppercase; margin-right:16px; }
+  .sw-icon { width:42px; height:42px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:13px; color:white; }
+
+  .footer { position:absolute; bottom:32px; left:60px; right:60px; display:flex; justify-content:space-between; align-items:center; }
+  .cta-text { font-size:18px; font-weight:700; color:var(--mustard); }
+  .page-number { font-size:14px; font-weight:600; color:var(--warm-gray); }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="header">
+    <div class="org-name">DATA STUDIO <span class="org-year">2025</span></div>
+    <div class="logo-circle">DS</div>
+  </div>
+  <div class="brand-badge"><div class="brand-text">✦ Proses Kami ✦</div></div>
+
+  <div class="section-heading">
+    <div class="heading-text">Gimana<br><span class="heading-accent">Caranya?</span></div>
+  </div>
+
+  <div class="process-box">
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <div class="step-title">Kirim Data & Kebutuhan</div>
+          <div class="step-desc">Kirimkan data penelitian kamu beserta tujuan analisis. Format bebas: Excel, CSV, SPSS, dll.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <div class="step-title">Konsultasi & Penawaran</div>
+          <div class="step-desc">Tim kami akan review data, rekomendasikan metode yang tepat, dan berikan penawaran harga.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <div class="step-title">Proses Analisis</div>
+          <div class="step-desc">Data dianalisis menggunakan software profesional. Output lengkap: tabel, grafik, dan interpretasi.</div>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div class="step-content">
+          <div class="step-title">Revisi & Konsultasi Hasil</div>
+          <div class="step-desc">Dapatkan hasil + konsultasi. Revisi minor GRATIS. Kami bantu sampai kamu paham.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="software-strip">
+    <span class="sw-label">Powered by</span>
+    <div class="sw-icon" style="background:#217346;">XLS</div>
+    <div class="sw-icon" style="background:#276DC3;">R</div>
+    <div class="sw-icon" style="background:#1F4E79;">SPSS</div>
+    <div class="sw-icon" style="background:#3776AB;">PY</div>
+    <div class="sw-icon" style="background:#7B2D8E;">ST</div>
+    <div class="sw-icon" style="background:#E2571E;">MN</div>
+  </div>
+
+  <div class="footer">
+    <div class="cta-text">👉 Hubungi kami sekarang!</div>
+    <div class="page-number">3/5</div>
+  </div>
+</div>
+</body>
+</html>

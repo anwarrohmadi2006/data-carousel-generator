@@ -1,0 +1,29 @@
+{
+  "brand": {
+    "name": "DATA STUDIO",
+    "year": "2025",
+    "initials": "DS",
+    "tagline": "Jasa Analisis Data Profesional"
+  },
+  "contact": {
+    "whatsapp": "+62 812-3456-7890",
+    "email": "hello@datastudio.id",
+    "instagram": "@datastudio.id",
+    "website": "datastudio.id"
+  },
+  "pricing": {
+    "deskriptif": "Rp 50rb–150rb",
+    "regresi": "Rp 100rb–350rb",
+    "hipotesis": "Rp 80rb–200rb",
+    "paket": "Mulai 500rb"
+  },
+  "software": ["XLS", "R", "SPSS", "PY", "ST", "MN"],
+  "software_colors": {
+    "XLS": "#217346",
+    "R": "#276DC3",
+    "SPSS": "#1F4E79",
+    "PY": "#3776AB",
+    "ST": "#7B2D8E",
+    "MN": "#E2571E"
+  }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --beige: #F5F0E8; --cream: #FAF7F2; --mustard: #D4A843;
+    --mustard-light: #E8C96A; --black: #1A1A1A; --charcoal: #2D2D2D;
+    --warm-gray: #8B8680; --white: #FEFDFB;
+  }
+  body { font-family: 'Poppins', sans-serif; background: var(--beige); display:flex; justify-content:center; align-items:center; min-height:100vh; }
+  .slide { width:1080px; height:1350px; background:var(--cream); position:relative; overflow:hidden; border-radius:8px; }
+
+  .header { padding:48px 60px 20px; display:flex; justify-content:space-between; align-items:flex-start; }
+  .org-name { font-family:'Space Grotesk',sans-serif; font-size:22px; font-weight:700; color:var(--charcoal); letter-spacing:1px; text-transform:uppercase; }
+  .org-year { color:var(--mustard); }
+  .logo-circle { width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px; color:white; background:var(--mustard); }
+
+  .brand-badge { text-align:center; margin:8px 0 40px; }
+  .brand-text { font-family:'Space Grotesk',sans-serif; font-size:16px; font-weight:600; color:var(--warm-gray); letter-spacing:6px; text-transform:uppercase; }
+
+  .hook-section { padding:0 80px; text-align:center; margin-bottom:48px; }
+  .hook-text { font-family:'Space Grotesk',sans-serif; font-size:48px; font-weight:800; color:var(--black); line-height:1.3; }
+  .hook-highlight { color:var(--mustard); }
+  .hook-emoji { font-size:56px; display:block; margin-bottom:20px; }
+
+  .body-section { padding:0 80px; }
+  .body-box { background:var(--mustard); border-radius:24px; padding:48px; margin-bottom:32px; }
+  .body-title { font-family:'Space Grotesk',sans-serif; font-size:28px; font-weight:800; color:var(--black); margin-bottom:20px; text-transform:uppercase; }
+  .body-text { font-size:20px; color:var(--charcoal); line-height:1.7; font-weight:500; }
+
+  .problem-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:24px; }
+  .problem-card { background:var(--white); border-radius:16px; padding:24px; text-align:center; }
+  .problem-emoji { font-size:40px; margin-bottom:12px; }
+  .problem-label { font-size:16px; font-weight:600; color:var(--charcoal); }
+
+  .deco { position:absolute; bottom:100px; right:40px; width:300px; height:300px; opacity:0.04; background:var(--black); border-radius:50%; }
+
+  .footer { position:absolute; bottom:32px; left:60px; right:60px; display:flex; justify-content:space-between; align-items:center; }
+  .cta-text { font-size:18px; font-weight:700; color:var(--mustard); }
+  .page-number { font-size:14px; font-weight:600; color:var(--warm-gray); }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="header">
+    <div class="org-name">DATA STUDIO <span class="org-year">2025</span></div>
+    <div class="logo-circle">DS</div>
+  </div>
+  <div class="brand-badge"><div class="brand-text">✦ Swipe untuk tau lebih lanjut ✦</div></div>
+
+  <div class="hook-section">
+    <div class="hook-emoji">😰</div>
+    <div class="hook-text">
+      Pusing olah data<br>
+      <span class="hook-highlight">skripsi / tesis?</span>
+    </div>
+  </div>
+
+  <div class="body-section">
+    <div class="body-box">
+      <div class="body-title">Kami Paham...</div>
+      <div class="body-text">
+        Mengerjakan analisis statistik sendiri itu <strong>melelahkan</strong> dan memakan waktu berhari-hari. Belum lagi pusing dengan output yang membingungkan.
+      </div>
+      <div class="problem-grid">
+        <div class="problem-card">
+          <div class="problem-emoji">🤯</div>
+          <div class="problem-label">Bingung pilih metode?</div>
+        </div>
+        <div class="problem-card">
+          <div class="problem-emoji">⏰</div>
+          <div class="problem-label">Deadline mepet?</div>
+        </div>
+        <div class="problem-card">
+          <div class="problem-emoji">📉</div>
+          <div class="problem-label">Hasil tidak signifikan?</div>
+        </div>
+        <div class="problem-card">
+          <div class="problem-emoji">💻</div>
+          <div class="problem-label">Software error?</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="deco"></div>
+
+  <div class="footer">
+    <div class="cta-text">👉 SWIPE untuk lihat solusinya!</div>
+    <div class="page-number">2/5</div>
+  </div>
+</div>
+</body>
+</html>

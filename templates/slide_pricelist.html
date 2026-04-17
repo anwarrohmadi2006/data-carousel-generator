@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --beige: #F5F0E8;
+    --cream: #FAF7F2;
+    --mustard: #D4A843;
+    --mustard-light: #E8C96A;
+    --mustard-dark: #B8922E;
+    --black: #1A1A1A;
+    --charcoal: #2D2D2D;
+    --warm-gray: #8B8680;
+    --white: #FEFDFB;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--beige);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+
+  .slide {
+    width: 1080px;
+    height: 1350px;
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  /* === HEADER === */
+  .header {
+    padding: 48px 60px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .org-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--charcoal);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .org-year {
+    color: var(--mustard);
+  }
+  .logos {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+  .logo-circle {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+    color: white;
+  }
+
+  /* === BRAND BADGE === */
+  .brand-badge {
+    text-align: center;
+    margin: 8px 0 16px;
+  }
+  .brand-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--warm-gray);
+    letter-spacing: 6px;
+    text-transform: uppercase;
+  }
+
+  /* === TITLE === */
+  .title-section {
+    text-align: center;
+    padding: 0 60px;
+    margin-bottom: 24px;
+  }
+  .main-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 86px;
+    font-weight: 900;
+    color: var(--mustard);
+    line-height: 1;
+    text-shadow: 3px 3px 0 var(--black), 5px 5px 0 rgba(0,0,0,0.15);
+    letter-spacing: -2px;
+  }
+  .subtitle {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--charcoal);
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+  .subtitle-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* === CONTENT BOX === */
+  .content-box {
+    margin: 24px 60px;
+    background: var(--mustard);
+    border-radius: 28px;
+    padding: 48px;
+    position: relative;
+    min-height: 600px;
+  }
+
+  .content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .section-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--black);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .service-list {
+    list-style: none;
+  }
+  .service-list li {
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--charcoal);
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .service-list li:last-child {
+    border-bottom: none;
+  }
+  .bullet {
+    width: 8px;
+    height: 8px;
+    background: var(--black);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  /* === SOFTWARE STRIP === */
+  .software-strip {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--black);
+    padding: 18px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    border-radius: 0 0 28px 28px;
+  }
+  .software-label {
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-right: 16px;
+  }
+  .sw-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 13px;
+    color: white;
+  }
+
+  /* === FOOTER === */
+  .footer {
+    padding: 24px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .contact {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .contact-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--charcoal);
+  }
+  .contact-icon {
+    width: 28px;
+    height: 28px;
+    background: var(--mustard);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .social {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  .social-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--warm-gray);
+  }
+
+  /* === DECORATIVE === */
+  .deco-splash {
+    position: absolute;
+    bottom: 180px;
+    left: 40px;
+    width: 220px;
+    height: 220px;
+    opacity: 0.06;
+    background: var(--black);
+    border-radius: 40% 60% 55% 45% / 55% 40% 60% 45%;
+  }
+
+  .page-number {
+    position: absolute;
+    bottom: 24px;
+    right: 60px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--warm-gray);
+  }
+</style>
+</head>
+<body>
+<div class="slide">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="org-name">DATA STUDIO <span class="org-year">2025</span></div>
+    <div class="logos">
+      <div class="logo-circle" style="background: var(--mustard);">DS</div>
+    </div>
+  </div>
+
+  <!-- Brand Badge -->
+  <div class="brand-badge">
+    <div class="brand-text">✦ Jasa Analisis Data Profesional ✦</div>
+  </div>
+
+  <!-- Title -->
+  <div class="title-section">
+    <div class="main-title">BIRO<br>OLAH DATA</div>
+    <div class="subtitle">
+      <span>📊</span>
+      <span>Layanan Analisis Statistik Terpercaya</span>
+    </div>
+  </div>
+
+  <!-- Content Box -->
+  <div class="content-box">
+    <div class="content-grid">
+      <!-- Left: Analisis Data -->
+      <div>
+        <div class="section-title">Analisis Data</div>
+        <ul class="service-list">
+          <li><span class="bullet"></span>Statistika Deskriptif</li>
+          <li><span class="bullet"></span>Analisis Regresi (Sederhana, Ganda, Logistik)</li>
+          <li><span class="bullet"></span>Analisis Variansi (ANOVA)</li>
+          <li><span class="bullet"></span>Uji Hipotesis (Z, T, Non-parametrik)</li>
+          <li><span class="bullet"></span>Analisis Data Kategorik</li>
+          <li><span class="bullet"></span>Analisis Multivariat</li>
+          <li><span class="bullet"></span>Uji Validitas & Reliabilitas</li>
+          <li><span class="bullet"></span>Runtun Waktu & Forecasting</li>
+          <li><span class="bullet"></span>Klasifikasi & Clustering</li>
+        </ul>
+      </div>
+
+      <!-- Right: Konsultasi -->
+      <div>
+        <div class="section-title">Konsultasi</div>
+        <ul class="service-list">
+          <li><span class="bullet"></span>Penyusunan Kuesioner</li>
+          <li><span class="bullet"></span>Desain Metodologi Penelitian</li>
+          <li><span class="bullet"></span>Pendampingan Skripsi / Tesis</li>
+          <li><span class="bullet"></span>Interpretasi Hasil Analisis</li>
+          <li><span class="bullet"></span>Review & Koreksi Output</li>
+          <li><span class="bullet"></span>Konsultasi Pemilihan Metode</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Software Strip -->
+    <div class="software-strip">
+      <span class="software-label">Support various software</span>
+      <div class="sw-icon" style="background: #217346;">XLS</div>
+      <div class="sw-icon" style="background: #276DC3;">R</div>
+      <div class="sw-icon" style="background: #1F4E79;">SPSS</div>
+      <div class="sw-icon" style="background: #3776AB;">PY</div>
+      <div class="sw-icon" style="background: #7B2D8E;">ST</div>
+      <div class="sw-icon" style="background: #E2571E;">MN</div>
+    </div>
+  </div>
+
+  <!-- Decorative -->
+  <div class="deco-splash"></div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="contact">
+      <div class="contact-row">
+        <div class="contact-icon">📞</div>
+        <span>+62 812-XXXX-XXXX</span>
+      </div>
+      <div class="contact-row">
+        <div class="contact-icon">✉️</div>
+        <span>datastudio@email.com</span>
+      </div>
+    </div>
+    <div class="social">
+      <div class="social-item">📸 @datastudio.id</div>
+      <div class="social-item">🌐 datastudio.id</div>
+    </div>
+  </div>
+
+  <div class="page-number">1/5</div>
+</div>
+</body>
+</html>

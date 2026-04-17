@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+  * { margin:0; padding:0; box-sizing:border-box; }
+  :root { --beige:#F5F0E8; --cream:#FAF7F2; --mustard:#D4A843; --black:#1A1A1A; --charcoal:#2D2D2D; --warm-gray:#8B8680; --white:#FEFDFB; }
+  body { font-family:'Poppins',sans-serif; background:var(--beige); display:flex; justify-content:center; align-items:center; min-height:100vh; }
+  .slide { width:1080px; height:1350px; background:var(--cream); position:relative; overflow:hidden; border-radius:8px; display:flex; flex-direction:column; }
+
+  .header { padding:48px 60px 20px; display:flex; justify-content:space-between; align-items:flex-start; }
+  .org-name { font-family:'Space Grotesk',sans-serif; font-size:22px; font-weight:700; color:var(--charcoal); letter-spacing:1px; text-transform:uppercase; }
+  .org-year { color:var(--mustard); }
+  .logo-circle { width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800; font-size:14px; color:white; background:var(--mustard); }
+
+  .main { flex:1; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:0 80px; text-align:center; }
+  .cta-emoji { font-size:80px; margin-bottom:32px; }
+  .cta-heading { font-family:'Space Grotesk',sans-serif; font-size:64px; font-weight:900; color:var(--black); line-height:1.2; margin-bottom:24px; }
+  .cta-accent { color:var(--mustard); }
+  .cta-desc { font-size:22px; color:var(--charcoal); line-height:1.6; max-width:700px; margin-bottom:48px; }
+
+  .contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; width:100%; margin-bottom:40px; }
+  .contact-card { background:var(--mustard); border-radius:20px; padding:32px; text-align:center; }
+  .contact-card.dark { background:var(--black); }
+  .contact-icon { font-size:36px; margin-bottom:12px; }
+  .contact-label { font-family:'Space Grotesk',sans-serif; font-size:14px; font-weight:600; color:var(--charcoal); text-transform:uppercase; letter-spacing:2px; margin-bottom:6px; }
+  .contact-card.dark .contact-label { color:var(--mustard); }
+  .contact-value { font-family:'Space Grotesk',sans-serif; font-size:22px; font-weight:700; color:var(--black); }
+  .contact-card.dark .contact-value { color:var(--white); }
+
+  .social-row { display:flex; gap:24px; justify-content:center; }
+  .social-badge { display:flex; align-items:center; gap:10px; background:var(--white); padding:14px 24px; border-radius:40px; }
+  .social-emoji { font-size:20px; }
+  .social-handle { font-size:16px; font-weight:600; color:var(--charcoal); }
+
+  .guarantee { margin-top:40px; display:flex; gap:24px; }
+  .guarantee-item { display:flex; align-items:center; gap:8px; font-size:15px; font-weight:600; color:var(--charcoal); }
+  .guarantee-icon { color:var(--mustard); font-size:18px; }
+
+  .page-number { position:absolute; bottom:32px; right:60px; font-size:14px; font-weight:600; color:var(--warm-gray); }
+</style>
+</head>
+<body>
+<div class="slide">
+  <div class="header">
+    <div class="org-name">DATA STUDIO <span class="org-year">2025</span></div>
+    <div class="logo-circle">DS</div>
+  </div>
+
+  <div class="main">
+    <div class="cta-emoji">🚀</div>
+    <div class="cta-heading">Siap <span class="cta-accent">Olah Data</span><br>Kamu?</div>
+    <div class="cta-desc">
+      Hubungi kami sekarang! Konsultasi awal <strong>GRATIS</strong>.
+      Kami bantu dari awal sampai hasil analisis siap dipakai.
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">📞</div>
+        <div class="contact-label">WhatsApp</div>
+        <div class="contact-value">+62 812-XXXX-XXXX</div>
+      </div>
+      <div class="contact-card dark">
+        <div class="contact-icon">✉️</div>
+        <div class="contact-label">Email</div>
+        <div class="contact-value">datastudio@email.com</div>
+      </div>
+    </div>
+
+    <div class="social-row">
+      <div class="social-badge">
+        <div class="social-emoji">📸</div>
+        <div class="social-handle">@datastudio.id</div>
+      </div>
+      <div class="social-badge">
+        <div class="social-emoji">🌐</div>
+        <div class="social-handle">datastudio.id</div>
+      </div>
+    </div>
+
+    <div class="guarantee">
+      <div class="guarantee-item"><span class="guarantee-icon">✓</span> Akurat & Profesional</div>
+      <div class="guarantee-item"><span class="guarantee-icon">✓</span> Revisi Gratis</div>
+      <div class="guarantee-item"><span class="guarantee-icon">✓</span> On Time</div>
+    </div>
+  </div>
+
+  <div class="page-number">5/5</div>
+</div>
+</body>
+</html>
